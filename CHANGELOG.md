@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 
 ⚠️ The project is still under active development. Until `1.0.0`, breaking changes can be included in MINOR versions.
+## [0.29.3] - 2026-12-09
+
+### 🐛 Bug Fixes
+
+- Removed the deprecated CONN_CLASS_CLOUD_POLL connection class from the config flow (#87)
+
+⚠️ The project is still under active development. Until `1.0.0`, breaking changes can be included in MINOR versions.
 ## [0.29.2] - 2026-11-06
 
 ### 🐛 Bug Fixes
