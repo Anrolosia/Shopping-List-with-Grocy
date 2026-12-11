@@ -2,5 +2,5 @@ freezegun
 homeassistant>=2024.1.0
 pytest
 pytest-asyncio
-ruff==0.17.6
+ruff==0.17.7
 check-jsonschema==0.40.0
